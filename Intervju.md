@@ -16,3 +16,21 @@
 16. Da li želite da dodam opciju pretrage, koja na osnovu naziva, daje podatke u kojoj se sedmici (kojem dijelu rasporeda) nalazi događaj sa unesenim nazivom?
 17. Da li imate neke posebne zahtjeve koje aplikacija treba da realizuje, a da ih nisam naveo?
 
+### Odgovori:
+1. Citavu akademsku godinu.
+2. Treba uključiti testove i ispite.
+3. Da, početni i krajnji rok zadace.
+4. Ne treba.
+5. Ne treba.
+6. Isključivo za jednog korisnika koji će sam sebi praviti raspored.
+7. Prilikom otvaranja aplikacije treba da se prikaže log in ekran za unos username i passworda, tek poslije validacije neka se prikaže raspored.
+8. Aplikacija treba da bude na 2 jezika (engleski i bhs).
+9. Da, svaki korisnik ima svoj raspored.
+10. Da.
+11. Da.
+12. Raspored se moze promijeniti.
+13. Ne.
+14. Da.
+15. Da.
+16. Da.
+17. Osim prikaza log in stranice nemam dodatnih zahtjeva.
